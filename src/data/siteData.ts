@@ -49,6 +49,7 @@ export const NAV_LINKS = [
   { name: "Process", href: "#process" },
   { name: "About", href: "#about" },
   { name: "Pricing", href: "#pricing" },
+  { name: "Invitations", href: "/invitations/index.html" },
   { name: "Contact", href: "#contact" },
 ];
 
@@ -459,7 +460,7 @@ export const ABOUT_DATA = {
 export const FAQ_DATA = [
   {
     q: "How much does a website cost?",
-    a: "Static websites from Kunj Technologies start from ₹9,999 (Basic), ₹14,999 (Standard) and from ₹19,999 (Premium). Dynamic websites with an admin panel start from ₹19,999 (Basic), ₹25,999 (Standard) and from ₹39,999 (Premium). Domain, hosting and support are included for the first year."
+    a: "Static websites from Kunj Technologies start from ₹9,999 (Basic), ₹14,999 (Standard) and from ₹19,999 (Premium). Dynamic websites with an admin panel start from ₹19,999 (Basic), ₹25,999 (Standard) and from ₹39,999 (Premium). Support is included for the first year."
   },
   {
     q: "How long does it take?",
@@ -479,7 +480,7 @@ export const FAQ_DATA = [
   },
   {
     q: "Do you provide domain and hosting?",
-    a: "Yes. Domain, hosting and support are included for the first year with every plan. After that, domain renewal is about ₹600–₹1,500 a year, and hosting renewal depends on whether your site is static or dynamic."
+    a: "Yes. Support is included for the first year with every plan. After that, domain renewal is about ₹600–₹1,500 a year, and hosting renewal depends on whether your site is static or dynamic."
   },
   {
     q: "Do you work with businesses outside Akola?",

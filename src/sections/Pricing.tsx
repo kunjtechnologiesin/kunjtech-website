@@ -374,7 +374,7 @@ export const Pricing: React.FC = () => {
               <div className="inline-flex items-center gap-1.5 rounded-full border border-ink/10 bg-card px-3 py-1.5 font-mono text-[11px] text-ink shadow-sm">
                 <span className="font-bold text-ink-muted">Included for 1 year:</span>
                 <span className="flex items-center gap-1 font-bold text-vermilion-text">
-                  <Check className="w-3.5 h-3.5 text-vermilion-text" strokeWidth={2.5} /> Domain, Hosting, Support
+                  <Check className="w-3.5 h-3.5 text-vermilion-text" strokeWidth={2.5} /> Support
                 </span>
               </div>
             </div>
@@ -571,16 +571,11 @@ export const Pricing: React.FC = () => {
             {RUNNING_COSTS.map(({ icon: Icon, title, desc, rows, note }) => (
               <div key={title} className="group relative overflow-hidden rounded-3xl border border-ink/10 bg-gradient-to-b from-white to-card p-4 sm:p-7 shadow-[0_24px_50px_-30px_rgba(17,17,16,0.35)] transition-all duration-500 hover:-translate-y-1 hover:border-vermilion-text/30">
                 <div className="absolute inset-x-8 top-0 h-[3px] rounded-b-full bg-gradient-to-r from-vermilion via-vermilion-text to-vermilion-light" />
-                <div className="flex items-center justify-between gap-3">
-                  <div className="flex items-center gap-3">
-                    <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-vermilion to-vermilion-text text-paper shadow-md">
-                      <Icon className="w-5 h-5" />
-                    </span>
-                    <h4 className="font-display font-black text-lg sm:text-xl whitespace-nowrap tracking-tight text-ink">{title}</h4>
-                  </div>
-                  <span className="whitespace-nowrap rounded-full border border-vermilion-text/30 bg-vermilion-text/5 px-2.5 py-0.5 sm:px-3 sm:py-1 font-mono text-[9px] sm:text-[10px] font-bold uppercase tracking-wider text-vermilion-text">
-                    Year 1 included
+                <div className="flex items-center gap-3">
+                  <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-vermilion to-vermilion-text text-paper shadow-md">
+                    <Icon className="w-5 h-5" />
                   </span>
+                  <h4 className="font-display font-black text-lg sm:text-xl whitespace-nowrap tracking-tight text-ink">{title}</h4>
                 </div>
 
                 <p className="mt-3 font-sans text-sm leading-relaxed text-ink-muted">{desc}</p>

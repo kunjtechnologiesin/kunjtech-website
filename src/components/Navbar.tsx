@@ -76,6 +76,7 @@ export const Navbar: React.FC<{ activeSectionId?: string }> = ({ activeSectionId
   }, []);
 
   const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
+    if (!href.startsWith('#')) return;
     e.preventDefault();
 
     // 1. Close mobile menu cleanly if open
