@@ -99,6 +99,30 @@ export const Hero: React.FC = () => {
       >
         {/* ═══ MOBILE HERO (< md) ═══ */}
         <div className="md:hidden flex flex-col flex-1 pt-32 pb-6 px-5">
+          {/* Invitations banner: mobile only */}
+          <a
+            href="/invitations/index.html"
+            className="relative flex items-center gap-3 mb-3 p-3 rounded-2xl overflow-hidden text-white active:scale-[0.98] transition-transform bg-gradient-to-br from-[#7a1430] to-[#35070f]"
+          >
+            <span className="relative w-[84px] h-[84px] shrink-0 scale-[0.8] -mx-2 -my-2">
+              <span className="absolute left-0 top-3 w-11 h-16 rounded-lg border-2 border-white/80 bg-[#1d6b63] flex items-center justify-center text-xl -rotate-12">🏡</span>
+              <span className="absolute right-0 top-3 w-11 h-16 rounded-lg border-2 border-white/80 bg-[#4b2a7b] flex items-center justify-center text-xl rotate-12">🎂</span>
+              <span className="absolute left-5 top-1 w-11 h-[72px] rounded-lg border-2 border-[#f6dc9a] bg-vermilion-text flex items-center justify-center text-2xl shadow-lg">💍</span>
+            </span>
+
+            <span className="flex-1 min-w-0">
+              <span className="block font-serif italic text-base leading-tight text-[#f6dc9a]">
+                Having a function at home?
+              </span>
+              <span className="block font-sans text-xs text-white/85 mt-0.5 leading-snug">
+                Invite everyone with one beautiful WhatsApp link.
+              </span>
+              <span className="inline-block mt-1.5 px-3 py-0.5 rounded-full bg-[#f6dc9a] text-[#35070f] font-sans text-xs font-bold">
+                See live invitations →
+              </span>
+            </span>
+          </a>
+
           {/* Tagline */}
           <Reveal delay={0.05}>
             <div className="font-mono text-[12px] text-vermilion-text uppercase tracking-widest font-bold mt-2">
